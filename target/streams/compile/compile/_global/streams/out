@@ -1,0 +1,5 @@
+[0m[[0m[31merror[0m] [0m[0mC:\Users\morgan.graves\Documents\Scala Play Cat Game\conf\routes:1:1: [33mmethod[0m [35mindex[0m in [33mclass[0m [35mCatController[0m must be called with () argument[0m
+[0m[[0m[31merror[0m] [0m[0mGET     /               controllers.CatController.index[0m
+[0m[[0m[31merror[0m] [0m[0mC:\Users\morgan.graves\Documents\Scala Play Cat Game\conf\routes:1:1: [33mmethod[0m [35mindex[0m in [33mclass[0m [35mCatController[0m must be called with () argument[0m
+[0m[[0m[31merror[0m] [0m[0mGET     /               controllers.CatController.index[0m
+[0m[[0m[31merror[0m] [0m[0mtwo errors found[0m

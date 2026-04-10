@@ -2,3 +2,174 @@
 2026.04.10 10:45:23 INFO  Memory monitor started
 2026.04.10 10:45:25 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
 2026.04.10 10:45:26 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\PutcodeHere.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 10:45:31 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/PutcodeHere.scala
+2026.04.10 10:45:33 INFO  Running List(C:\Users\morgan.graves\AppData\Local\Coursier\data\bin\scala-cli.BAT, setup-ide, C:\Users\morgan.graves\Documents\Scala Play Cat Game)
+2026.04.10 10:45:37 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\PutcodeHere.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 10:45:37 INFO  Attempting to connect to the build server...
+2026.04.10 10:45:37 INFO  Running BSP server List(C:\Users\morgan.graves\AppData\Local\Coursier\data\bin\.scala-cli.aux.exe, bsp, --json-options, C:\Users\morgan.graves\Documents\Scala Play Cat Game\.scala-build\ide-options-v2.json, --json-launcher-options, C:\Users\morgan.graves\Documents\Scala Play Cat Game\.scala-build\ide-launcher-options.json, --envs-file, C:\Users\morgan.graves\Documents\Scala Play Cat Game\.scala-build\ide-envs.json, C:\Users\morgan.graves\Documents\Scala Play Cat Game)
+2026.04.10 10:45:38 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/PutcodeHere.scala
+2026.04.10 10:45:38 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\PutcodeHere.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 10:45:39 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/PutcodeHere.scala
+2026.04.10 10:45:42 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\bsp.trace.json or C:\Users\morgan.graves\AppData\Local\scalameta\metals\cache\bsp.trace.json
+2026.04.10 10:45:49 INFO  time: Connected to build server in 11s
+2026.04.10 10:45:49 INFO  Connected to Build server: scala-cli v1.12.5
+2026.04.10 10:45:49 INFO  Created report: Optional.empty
+2026.04.10 10:45:49 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 10:45:49 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 10:45:49 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 10:45:49 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 10:45:49 INFO  time: Imported build in 0.32s
+2026.04.10 10:45:49 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\PutcodeHere.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 10:45:49 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/PutcodeHere.scala
+2026.04.10 10:45:53 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.10 10:45:54 INFO  compiling scala play cat game_dc188c424c (1 scala source)
+2026.04.10 10:45:54 INFO  time: indexed workspace in 4.84s
+2026.04.10 10:45:54 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\PutcodeHere.scala
+2026.04.10 10:45:54 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\PutcodeHere.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 10:45:54 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\PutcodeHere.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 10:45:54 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\PutcodeHere.scala
+2026.04.10 10:45:54 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/PutcodeHere.scala
+2026.04.10 10:45:56 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\PutcodeHere.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 10:45:56 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/PutcodeHere.scala
+2026.04.10 11:27:52 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\controllers\CatController.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:27:52 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\controllers\CatController.scala
+2026.04.10 11:27:52 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\controllers\CatController.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:27:53 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/controllers/CatController.scala
+2026.04.10 11:27:55 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:27:55 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:27:55 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:27:55 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:27:55 INFO  compiling scala play cat game_dc188c424c (1 scala source)
+2026.04.10 11:27:57 INFO  time: indexed workspace in 2.46s
+2026.04.10 11:27:57 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\controllers\CatController.scala
+2026.04.10 11:27:57 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\controllers\CatController.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:27:57 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/controllers/CatController.scala
+2026.04.10 11:28:27 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:28:27 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala
+2026.04.10 11:28:27 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:28:27 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:28:27 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:28:27 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:28:29 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:28:29 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:28:29 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:28:29 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:28:29 INFO  compiling scala play cat game_dc188c424c (1 scala source)
+2026.04.10 11:28:31 INFO  time: indexed workspace in 2.27s
+2026.04.10 11:28:31 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala
+2026.04.10 11:28:31 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:28:31 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:28:39 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Mood.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:28:39 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Mood.scala
+2026.04.10 11:28:39 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Mood.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:28:39 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Mood.scala
+2026.04.10 11:28:39 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Mood.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:28:39 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Mood.scala
+2026.04.10 11:28:41 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:28:41 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:28:41 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:28:41 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:28:41 INFO  compiling scala play cat game_dc188c424c (1 scala source)
+2026.04.10 11:28:43 INFO  time: indexed workspace in 1.94s
+2026.04.10 11:28:43 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Mood.scala
+2026.04.10 11:28:43 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Mood.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:28:43 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Mood.scala
+2026.04.10 11:28:53 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Mood.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:29:07 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:29:07 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala
+2026.04.10 11:29:07 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:29:07 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/repositories/InMemoryCatRepository.scala
+2026.04.10 11:29:08 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:29:08 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/repositories/InMemoryCatRepository.scala
+2026.04.10 11:29:10 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:29:10 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:29:10 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:29:10 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:29:10 INFO  time: Imported build in 0.1s
+2026.04.10 11:29:10 INFO  compiling scala play cat game_dc188c424c (1 scala source)
+2026.04.10 11:29:12 INFO  time: indexed workspace in 2s
+2026.04.10 11:29:12 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala
+2026.04.10 11:29:12 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:29:12 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/repositories/InMemoryCatRepository.scala
+2026.04.10 11:29:39 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\main.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:29:54 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\createCat.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:30:01 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\viewCat.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:30:10 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\error.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:36:02 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala
+2026.04.10 11:36:02 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:36:02 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:36:05 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:12 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\build.sbt. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:12 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\build.sbt
+2026.04.10 11:39:12 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\build.sbt. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:12 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:12 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\build.sbt. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:12 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\build.sbt
+2026.04.10 11:39:12 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:39:12 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:12 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:39:22 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:22 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\project\plugins.sbt
+2026.04.10 11:39:22 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:22 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:22 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\project\plugins.sbt
+2026.04.10 11:39:22 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\project\plugins.sbt. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:22 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:39:22 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:22 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:39:44 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\controllers\CatController.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:44 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\controllers\CatController.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:44 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\controllers\CatController.scala
+2026.04.10 11:39:44 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:39:44 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:40:02 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:02 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:40:05 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\main.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:05 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\main.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:05 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:05 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:40:20 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\index.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:20 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\index.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:20 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:20 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\index.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:20 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:40:20 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:20 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:40:30 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\createCat.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:30 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\error.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:30 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\viewCat.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:30 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\createCat.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:30 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:30 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:40:30 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\error.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:30 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\views\viewCat.scala.html. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:30 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:40:30 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:41:08 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\build.sbt
+2026.04.10 11:41:08 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\controllers\CatController.scala
+2026.04.10 11:41:08 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\project\plugins.sbt
+2026.04.10 11:41:08 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:41:08 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:41:08 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\domain\Cat.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:41:08 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/domain/Cat.scala
+2026.04.10 11:41:12 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala
+2026.04.10 11:41:12 INFO  no build target found for C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.04.10 11:41:12 WARN  Could not find semantic tokens for: file:///C:/Users/morgan.graves/Documents/Scala%20Play%20Cat%20Game/app/repositories/InMemoryCatRepository.scala
+Apr 10, 2026 11:41:24 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.04.10 11:42:35 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:42:35 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:42:35 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:42:35 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:42:36 INFO  compiling scala play cat game_dc188c424c (9 scala sources and 1 java source)
+2026.04.10 11:42:38 INFO  time: indexed workspace in 3.09s
+2026.04.10 11:42:38 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala
+2026.04.10 11:42:43 INFO  compiling scala play cat game_dc188c424c (9 scala sources and 1 java source)
+2026.04.10 11:42:49 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:42:49 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:42:49 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:42:49 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "C:\Users\morgan.graves\Documents\Scala Play Cat Game\.metals\.reports\bloop\2026-04-10\r_Empty build targets...._10-45-49-485.md")
+2026.04.10 11:42:49 INFO  compiling scala play cat game_dc188c424c (14 scala sources and 1 java source)
+2026.04.10 11:42:51 INFO  time: indexed workspace in 2.25s
+2026.04.10 11:42:51 WARN  no build target for: C:\Users\morgan.graves\Documents\Scala Play Cat Game\app\repositories\InMemoryCatRepository.scala
+2026.04.10 11:42:53 INFO  compiling scala play cat game_dc188c424c (14 scala sources and 1 java source)
